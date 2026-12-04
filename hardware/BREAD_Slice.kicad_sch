@@ -1549,7 +1549,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "WS2812B_5050_1"
+		(symbol "KMLib_IC_Digital:WS2812B_4020_RGB_LED"
 			(pin_names
 				(offset 0.254)
 			)
@@ -1559,28 +1559,26 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 5.08 5.715 0)
+				(at 7.874 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right bottom)
 				)
 			)
-			(property "Value" "WS2812B_5050"
-				(at 1.27 -5.715 0)
+			(property "Value" "WS2812B_4020_RGB_LED"
+				(at 9.906 -6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "SparkFun-LED:WS2812-5050-4pin"
+			(property "Footprint" "KMLib_IC_SMD:WS2812B-4020"
 				(at -16.51 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1592,7 +1590,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://cdn.sparkfun.com/datasheets/BreakoutBoards/WS2812B.pdf"
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C965557.html"
 				(at -33.02 -10.795 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1604,7 +1602,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "RGB LED with integrated controller"
+			(property "Description" "Worldsemi WS2812B-4020 side-emitting RGB LED with integrated controller, 4.0 x 2.0 mm, one-wire 800 kbit/s GRB, VDD 3.7 to 5.3 V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1615,18 +1613,7 @@
 					)
 				)
 			)
-			(property "PROD_ID" "DIO-12503"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun RGB LED NeoPixel addressable WS2812 APA102"
+			(property "ki_keywords" "RGB LED NeoPixel addressable WS2812B-4020 side-emitting side-view"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1637,7 +1624,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+			(property "ki_fp_filters" "WS2812B-4020*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1648,7 +1635,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_1_0_0"
+			(symbol "WS2812B_4020_RGB_LED_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -1658,7 +1645,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_1_0_1"
+			(symbol "WS2812B_4020_RGB_LED_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -1755,7 +1742,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_1_1_1"
+			(symbol "WS2812B_4020_RGB_LED_1_1"
 				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
@@ -1766,7 +1753,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1784,7 +1771,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1802,7 +1789,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1820,7 +1807,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5818,13 +5805,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
-			(at 48.26 71.1136 0)
+		(property "Value" "100n 50V X7R"
+			(at 53 65.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -6132,13 +6119,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
-			(at 48.26 81.2736 0)
+		(property "Value" "22u 10V X5R"
+			(at 60.5 81.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.9 0.9)
 				)
 				(justify right)
 			)
@@ -6747,8 +6734,7 @@
 		)
 	)
 	(symbol
-		(lib_name "WS2812B_5050_1")
-		(lib_id "SparkFun-LED:WS2812B_5050")
+		(lib_id "KMLib_IC_Digital:WS2812B_4020_RGB_LED")
 		(at 25.4 31.75 0)
 		(unit 1)
 		(body_style 1)
@@ -6768,17 +6754,17 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B_5050"
+		(property "Value" "WS2812B-4020"
 			(at 20.32 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Footprint" "KMLib_IC_SMD:WS2812-5050-4PIN"
+		(property "Footprint" "KMLib_IC_SMD:WS2812B-4020"
 			(at 8.89 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6790,7 +6776,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn.sparkfun.com/datasheets/BreakoutBoards/WS2812B.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C965557.html"
 			(at -7.62 42.545 0)
 			(hide yes)
 			(show_name no)
@@ -6802,19 +6788,8 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller"
+		(property "Description" "Worldsemi WS2812B-4020 side-emitting RGB LED with integrated controller, 4.0 x 2.0 mm, one-wire 800 kbit/s GRB, VDD 3.7 to 5.3 V"
 			(at 25.4 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "DIO-12503"
-			(at 25.4 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7570,15 +7545,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
-			(at 58.42 81.2736 0)
+		(property "Value" "22u 10V X5R"
+			(at 62.7 86.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -8183,7 +8157,7 @@
 		(dnp no)
 		(uuid "e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(property "Reference" "C1"
-			(at 22.86 78.7337 0)
+			(at 22.86 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8193,13 +8167,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 22.86 76.1937 0)
+		(property "Value" "10u 25V X5R"
+			(at 24.5 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
@@ -8363,7 +8337,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 16.51 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8433,18 +8407,17 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 30.48 38.1 0)
+		(property "Value" "100n 50V X7R"
+			(at 36.95 37.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 36.5252 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
