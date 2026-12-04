@@ -5806,12 +5806,12 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 48.26 71.1136 0)
+			(at 53 65.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -6120,12 +6120,12 @@
 			)
 		)
 		(property "Value" "22u 10V X5R"
-			(at 48.26 81.2736 0)
+			(at 60.5 81.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.9 0.9)
 				)
 				(justify right)
 			)
@@ -7546,14 +7546,13 @@
 			)
 		)
 		(property "Value" "22u 10V X5R"
-			(at 58.42 81.2736 0)
+			(at 62.7 86.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -8158,7 +8157,7 @@
 		(dnp no)
 		(uuid "e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(property "Reference" "C1"
-			(at 22.86 78.7337 0)
+			(at 22.86 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8169,12 +8168,12 @@
 			)
 		)
 		(property "Value" "22u 25V X5R"
-			(at 22.86 76.1937 0)
+			(at 24.5 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
