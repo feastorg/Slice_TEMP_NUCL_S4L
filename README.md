@@ -41,11 +41,9 @@ default. Cut one to isolate that line from the MCU.
 
 - Built: not yet built; a template, not meant to be built as it stands. The
   silkscreen title reads "BREAD Slice / Template / SLC_TEMP-4L /
-  R3 04-2025".
+  G3 r1 12-2026".
 - Tested: no bench records.
-- Known issues:
-  [#6](https://github.com/feastorg/Slice_TEMP_NUCL_S4L/issues/6) (apply the
-  template fix pack and put the I2C links on their routes).
+- Known issues: none open.
 
 ## Use
 
