@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+# slice.yaml: BREAD Slice manifest, schema 2.4 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.4'
 id: slice-temp-nucl-s4l
 name: Slice Template — Nucleo32, Small, 4-Layer
 summary: Starter template for BREADS-compatible Slices using STM32 Nucleo32 on a small 4-layer PCB (70x100mm).
@@ -17,6 +17,8 @@ hardware:
   mcu:
     form_factor: nucleo32
   core: v1
+  legend:
+    name: NUCL S
 interfaces:
   host:
     address_default: null
