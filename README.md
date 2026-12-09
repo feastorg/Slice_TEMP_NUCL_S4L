@@ -9,7 +9,7 @@ board is free for the new design.
 **Board:** S, 70 × 100 mm, 4 layers · **MCU:** STM32 Nucleo-32 (NUCLEO-L432KC) ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_TEMP_NUCL_S4L/)
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_TEMP_NUCL_S4L/)
 
 ## Connections
 
