@@ -13049,7 +13049,7 @@
 		)
 		(uuid "f8337178-6a56-47ed-80fa-eb7cc88d141a")
 	)
-	(text "U3 and U4 (TI PCA9306) hold the MCU side at 3.3 V; the bus side may be 5 V or 3.3 V.\nThe bus lines get no pull-up here: the controller's side fits them (slice-interface-1).\nWith the Slice's 5 V off, EN is low and all four lines are open: the card does not load the bus."
+	(text "U3 and U4 (TI PCA9306) hold the MCU side at 3.3 V; the bus side may be 5 V or 3.3 V.\nThe bus lines get no pull-up here: the controller's side fits them (slice-interface-1).\nWith no 5 V on the board, EN is low and all four lines are open: the card does not load the bus.\nUSB on the Nucleo also feeds that 5 V: power the Slice first, then connect USB (UM1956, 7.4.2)."
 		(exclude_from_sim no)
 		(at 163.83 63.5 0)
 		(effects

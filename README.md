@@ -36,7 +36,9 @@ for INT and SYNC, sit between the jumpers and the Nucleo and hold its pins at
 - JP5, open by default, joins a 10k pull-up (R9) from INT to the slice's 5 V.
   Bridge it only on a 5 V bus whose controller fits no INT pull-up; bridged, it
   loads INT while the slice is off.
-- With the slice's 5 V off, both translators are off and do not hold the bus.
+- With no 5 V on the board, both translators are off and do not hold the bus.
+  USB on the Nucleo also feeds that 5 V, so the translators are then on. Power
+  the slice first, then connect USB: ST requires that order (UM1956, 7.4.2).
 
 PA4 and PA5 need this: they are not 5 V tolerant (4.0 V absolute maximum,
 STM32L432KC datasheet, Tables 14 and 18).
