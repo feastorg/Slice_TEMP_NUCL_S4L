@@ -26,6 +26,10 @@ default. Cut one to isolate that line from the MCU.
 | JP3 | INT (J1.7) | D3 (PB0) |
 | JP4 | SYNC (J1.8) | A3 (PA4) |
 
+PA4 and PA5 are not 5 V tolerant (4.0 V absolute maximum, STM32L432KC
+datasheet, Tables 14 and 18), and SYNC and the bus I2C data line reach them
+with no level shifter. Cut JP2 and JP4 before using the board on a 5 V bus.
+
 ## Nucleo pin map
 
 | Pin | Net | Purpose |
@@ -42,6 +46,12 @@ default. Cut one to isolate that line from the MCU.
 - Built: not yet built; a template, not meant to be built as it stands. The
   silkscreen title reads "BREAD Slice / Template / SLC_TEMP-4L /
   G3 r1 12-2026".
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1.
+  Hand parts: J1 (PPTC101LGBN-RC), D1 (WS2812B-4020) and U2 (NUCLEO-L432KC, which
+  comes with its pins fitted). To socket U2, fit two 1x15 2.54 mm female headers
+  (Sullins PPTC151LFBN-RC or equal). Without USB the Nucleo stays in reset on the
+  slice's 5 V until its solder bridge SB9 is removed (UM1956, 7.4.2).
 - Tested: no bench records.
 - Known issues: none open.
 
