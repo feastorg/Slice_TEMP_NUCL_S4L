@@ -2,9 +2,9 @@
 
 A starting point for new BREAD Slice designs, not a board to manufacture on
 its own. It carries the parts every G3 slice shares: the bus socket, the
-AP63205 12 V to 5 V buck, a WS2812B status LED, the e-stop divider and solder
-jumpers that link each bus line to an STM32 NUCLEO-L432KC. The rest of the
-board is free for the new design.
+AP63205 12 V to 5 V buck, a WS2812B status LED, the e-stop divider, and solder
+jumpers and level translators that link each bus line to an STM32
+NUCLEO-L432KC. The rest of the board is free for the new design.
 
 **Board:** S, 70 × 100 mm, 4 layers · **MCU:** STM32 Nucleo-32 (NUCLEO-L432KC) ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml)
@@ -26,19 +26,30 @@ default. Cut one to isolate that line from the MCU.
 | JP3 | INT (J1.7) | D3 (PB0) |
 | JP4 | SYNC (J1.8) | A3 (PA4) |
 
-PA4 and PA5 are not 5 V tolerant (4.0 V absolute maximum, STM32L432KC
-datasheet, Tables 14 and 18), and SYNC and the bus I2C data line reach them
-with no level shifter. Cut JP2 and JP4 before using the board on a 5 V bus.
+The bus may run at 5 V or 3.3 V. Two PCA9306 translators, U3 for I2C and U4
+for INT and SYNC, sit between the jumpers and the Nucleo and hold its pins at
+3.3 V, with a 10k pull-up to the Nucleo's 3.3 V on each line (R4, R5, R7, R8).
+
+- SCL and SDA get no pull-up on the bus side: the controller's side of the bus
+  provides them.
+- Keep PA4 (SYNC) an input. Drive PB0 (INT) open-drain: low, or released.
+- JP5, open by default, joins a 10k pull-up (R9) from INT to the slice's 5 V.
+  Bridge it only on a 5 V bus whose controller fits no INT pull-up; bridged, it
+  loads INT while the slice is off.
+- With the slice's 5 V off, both translators are off and do not hold the bus.
+
+PA4 and PA5 need this: they are not 5 V tolerant (4.0 V absolute maximum,
+STM32L432KC datasheet, Tables 14 and 18).
 
 ## Nucleo pin map
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
 | D2 (PA12) | ESTOP | E-stop input, LOW = stop; R1 (33k) and R2 (68k) divide the bus line down for the 3.3 V MCU (2.90 V at 4.3 V, 3.54 V at 5.25 V) |
-| D3 (PB0) | INT | bus interrupt, through JP3 |
-| A3 (PA4) | SYNC | bus sync, through JP4 |
-| A4 (PA5) | I2C_DAT | bus I2C data, through JP2; the Nucleo's SB18 joins it to PB7 (I2C1_SDA), so keep PA5 a floating input |
-| A5 (PA6) | I2C_CLK | bus I2C clock, through JP1; the Nucleo's SB16 joins it to PB6 (I2C1_SCL), so keep PA6 a floating input |
+| D3 (PB0) | INT | bus interrupt, through JP3 and U4 |
+| A3 (PA4) | SYNC | bus sync, through JP4 and U4 |
+| A4 (PA5) | I2C_DAT | bus I2C data, through JP2 and U3; the Nucleo's SB18 joins it to PB7 (I2C1_SDA), so keep PA5 a floating input |
+| A5 (PA6) | I2C_CLK | bus I2C clock, through JP1 and U3; the Nucleo's SB16 joins it to PB6 (I2C1_SCL), so keep PA6 a floating input |
 | A6 (PA7) | LED | WS2812B status LED (D1) data |
 
 ## Status
