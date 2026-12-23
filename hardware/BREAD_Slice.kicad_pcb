@@ -628,6 +628,32 @@
 				)
 			)
 		)
+		(property "MPN" "PPTC101LGBN-RC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da747c09-698d-4a29-afc4-91ed36bcd93a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f83171c3-e2f5-4965-a260-512affa9ff2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/00000000-0000-0000-0000-00005fe6b3c7")
 		(sheetname "/")
@@ -2207,7 +2233,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0733KL"
+		(property "MPN" "0805W8F3302T5E"
 			(at 0 0 315)
 			(layer "F.Fab")
 			(hide yes)
@@ -2227,6 +2253,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17633"
+			(at 0 0 315)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f36a155-7f5b-45e2-b852-abf74be447be")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3029,6 +3068,32 @@
 				)
 			)
 		)
+		(property "MPN" "WS2812B-4020"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70a54510-26c8-4876-9a24-c2d618689044")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7560ba0-7770-4ad0-b64d-990835454442")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5ccc19f9-5973-4c59-b7b0-807c4913baf4")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -3376,6 +3441,32 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "NUCLEO-L432KC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f84514a-8b03-4161-8145-01601bc5e992")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df3f83dd-63cd-414b-a44c-fe01e226a75e")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4230,7 +4321,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0768KL"
+		(property "MPN" "0805W8F6802T5E"
 			(at 0 0 135)
 			(layer "F.Fab")
 			(hide yes)
@@ -4250,6 +4341,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17801"
+			(at 0 0 135)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e40a36f-20ef-49c9-8ad6-73c678e5d8af")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4411,6 +4515,34 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c7ba97a8-87d1-411f-a605-304d7b716e42")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "661c052a-3fd5-4067-87db-a24687a0dae1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/823bab40-4620-4366-bab3-235ce10f5b1e")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -4549,6 +4681,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2f2e3567-8b25-45bb-a109-c8c73b442c75")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CL31A106KBHNNNE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "24fa26ce-8677-4417-af35-86f286c2955b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C13585"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "09e04752-220f-4d40-9799-ae47f3d43f17")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4755,6 +4915,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e81ea60f-3a11-487c-a3d8-e261537b1f69")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "AP63205WU-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "449b13d7-2ffc-4e39-b6a7-76e77090b2dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2071056"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "352633ef-52aa-4cd2-a3d9-792cd3862167")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5387,6 +5575,34 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CL31B104KBCNNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "50fc72d4-abe3-4c2c-916d-163dd4abcd5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5fcb281b-8898-489e-b1a3-231de008f231")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "/")
@@ -5586,6 +5802,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d62f5f9a-edfc-4392-a51b-43f085d2d3dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CL31A226KAHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b9a0d5a6-2b70-42d8-83f4-c027b817a4de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3a9b335e-7fea-4347-9c93-191fee971704")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5900,6 +6144,34 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CL31A226KAHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b89e3366-59f5-4d5b-b1cf-6d11fba44384")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f18725ce-d6e7-4461-a20e-342dc8e4f24d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(sheetname "/")
@@ -6067,7 +6339,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7uH"
+		(property "Value" "4.7uH Isat>=1.4A"
 			(at 0 -2.28 0)
 			(layer "B.Fab")
 			(uuid "aa0338ce-d759-4269-8041-aceab5fedd00")
@@ -6099,6 +6371,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2a75483d-7df8-43fe-bc55-53df1d0e8790")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1d659398-6b07-4068-9bec-f91a40ad59eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2045343"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3fd96e9a-8939-4fc8-b09a-bfab43c523cc")
 			(effects
 				(font
 					(size 1.27 1.27)
