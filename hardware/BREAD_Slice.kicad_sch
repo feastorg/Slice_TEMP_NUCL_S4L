@@ -4629,16 +4629,6 @@
 		)
 		(uuid "14ce5e44-05f3-430b-b7d6-d2520c7afe6c")
 	)
-	(text "internal note: removed int to \nmove estop to make room on D2"
-		(exclude_from_sim no)
-		(at 51.308 56.642 0)
-		(effects
-			(font
-				(size 0.889 0.889)
-			)
-		)
-		(uuid "2be12411-a078-4036-b4a1-92f6bf3e4150")
-	)
 	(text "Backplane Conn."
 		(exclude_from_sim no)
 		(at 50.8 20.32 0)
@@ -8100,7 +8090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uH Isat>=1.4A"
+		(property "Value" "4.7uH Isat>=3A"
 			(at 49.53 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
