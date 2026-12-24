@@ -11,7 +11,9 @@ parts only; a Slice made from it adds its own.
    Neither may be a short.
 3. **12 V on the bus socket, current limit 100 mA, still without the Nucleo:** +5VD reads
    4.9 to 5.1 V.
-4. **Fit the Nucleo with the power off, then power up:** +3V3 reads 3.2 to 3.4 V.
+4. **Remove the Nucleo's solder bridge SB9** (UM1956, 7.4.2): without USB it otherwise
+   stays in reset. Fit the Nucleo with the power off, then power up: +3V3 reads 3.2 to
+   3.4 V.
 5. **E-stop:** the Nucleo's e-stop pin (PA12) reads LOW with bus pin 6 open, and HIGH with
    5 V on it through 1 kΩ. Use no internal pull-up.
 6. **LED:** D1 shows red, green and blue in turn.
