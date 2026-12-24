@@ -40,11 +40,10 @@ for INT and SYNC, sit between the jumpers and the Nucleo and hold its pins at
   USB on the Nucleo also feeds that 5 V, so the translators are then on. Power
   the slice first, then connect USB: ST requires that order (UM1956, 7.4.2).
 
-**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
-Nucleo's +5V. From there current runs back through the buck (L1, then U1's
-internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
-the Loaf shares that bus, so one laptop port may try to power them all. Power
-the Loaf first, or take the Slice out.
+**USB does not feed the Loaf.** On USB alone, everything on this Slice's +5V runs from the PC's
+port, 300 mA at most (UM1956, 7.4.1). D3 keeps USB off the +12V bus, apart from its leakage (B340A:
+0.5 mA at most at 25 °C, 20 mA at 100 °C), and the buck stays off until the bus has 7 to 8 V. Keep
+ST's order: slice power first, then USB.
 
 The Nucleo's USB socket faces the board's bottom edge, 0.45 mm inside it. The
 printed case has no opening for it yet: use USB with the case open.
@@ -79,6 +78,9 @@ STM32L432KC datasheet, Tables 14 and 18).
 - Known issues: none open.
 
 ## Use
+
+**Fit the Loaf's printed guide, supply off, and check that pin 1 meets pin 1.** One pin off puts 12 V
+on the bus lines.
 
 Copy the template into a new Slice repository, then rename the board, its
 `slice.yaml` and its silkscreen title.
