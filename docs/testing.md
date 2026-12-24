@@ -6,7 +6,7 @@ description: "Bring-up steps for the parts that every Slice made from this templ
 No board made from this template has been tested yet. These steps cover the shared
 parts only; a Slice made from it adds its own.
 
-1. **Look:** solder joints, and the direction of U1, U3 and U4, D1 and the Nucleo.
+1. **Look:** solder joints, and the direction of U1, U3, U4, D1, D3 and the Nucleo.
 2. **Without the Nucleo, no power:** measure from +12V to ground and from +5VD to ground.
    Neither may be a short.
 3. **12 V on the bus socket, current limit 100 mA, still without the Nucleo:** +5VD reads
@@ -19,4 +19,8 @@ parts only; a Slice made from it adds its own.
 6. **LED:** D1 shows red, green and blue in turn.
 7. **I2C:** a controller on the bus finds the Nucleo, once with the bus pulled up to 5 V
    and once to 3.3 V.
-8. **USB:** only with the Slice out of the Loaf, or with the Loaf powered first.
+8. **USB:** power the Loaf first, then connect USB.
+9. **Back-feed:** take the 12 V off, join 1 kΩ from +12V to ground and leave USB in. +12V reads
+   under 0.5 V: D3 blocks.
+10. **Switch-on with USB in:** take the 1 kΩ off and switch the 12 V on, with an oscilloscope on
+    +5VD: the peak stays under 5.5 V.

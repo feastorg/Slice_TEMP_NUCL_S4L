@@ -11,9 +11,18 @@ own design. The pin map, the jumpers and the assembly notes are in the
 
 | Rail | From | Feeds |
 | --- | --- | --- |
-| +12V | bus pins 2 and 9 | the buck U1; free for the new design |
+| +12V | bus pins 2 and 9 | the buck U1, through D3; free for the new design |
+| +12V_BUCK | +12V, through D3 | the buck U1 only |
 | +5VD | U1, an AP63205 buck, 2 A at most | the Nucleo, the status LED, the translators' enable |
 | +3V3 | the Nucleo's own regulator | the 3.3 V side of the level translators |
+
+D3 (B340A) keeps USB power from running back through the buck onto the bus. At 2 A out it takes
+about 0.5 V and 0.5 W, the most by its datasheet. Join other 12 V loads to +12V, ahead of D3.
+
+R10 (100 kΩ from +12V, ahead of D3) and R11 (18 kΩ) start the buck at 7.2 to 8.1 V on the bus and
+stop it at 6.0 to 7.4 V, so on USB alone it stays off. Do not join EN to VIN: the buck would then
+run on USB at full duty, and +5VD would overshoot to 6 V or more when the Loaf is switched on
+(simulated).
 
 The ground is a plane on the first inner layer: GNDPWR in the upper half, GNDD in the
 lower half, where the Nucleo is. They join at the net tie NT1. The second inner layer
