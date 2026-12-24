@@ -23,4 +23,5 @@ parts only; a Slice made from it adds its own.
 9. **Back-feed:** take the 12 V off, join 1 kΩ from +12V to ground and leave USB in. +12V reads
    under 0.5 V: D3 blocks.
 10. **Switch-on with USB in:** take the 1 kΩ off and switch the 12 V on, with an oscilloscope on
-    +5VD: the peak stays under 5.5 V.
+    +5VD: the peak stays under 5.5 V. This once, against ST's order: nothing else may hang
+    on +5VD, so that the PC's port stays under 300 mA.
