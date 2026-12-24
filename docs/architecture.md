@@ -1,51 +1,33 @@
 ---
 title: "Architecture Overview"
-description: "High-level architecture: electrical, firmware, and mechanical design notes."
+description: "What the template provides: power, bus, planes and placement."
 ---
 
-Overview of the electrical, firmware, and mechanical design of this Slice.
+This page describes the template. A Slice made from it replaces this page with its
+own design. The pin map, the jumpers and the assembly notes are in the
+[README](../README.md).
 
-## 🧠 Purpose
+## Power
 
-<!-- Briefly describe the function of the Slice -->
+| Rail | From | Feeds |
+| --- | --- | --- |
+| +12V | bus pins 2 and 9 | the buck U1; free for the new design |
+| +5VD | U1, an AP63205 buck, 2 A at most | the Nucleo, the status LED, the translators' enable |
+| +3V3 | the Nucleo's own regulator | the 3.3 V side of the level translators |
 
-This Slice is designed as a template for creating new Slice modules, with variants supporting different mechanical and electrical configurations. It is intended to standardize layout and encourage reuse.
+The ground is a plane on the first inner layer: GNDPWR in the upper half, GNDD in the
+lower half, where the Nucleo is. They join at the net tie NT1. The second inner layer
+has +12V and +5VD the same way. All signals run on the outer layers.
 
-## 🔌 Interfaces
+## Bus
 
-| Signal | Connector | Direction | Voltage | Notes |
-| ------ | --------- | --------- | ------- | ----- |
-| ...    | ...       | ...       | ...     | ...   |
+The bus may run at 5 V or 3.3 V. Two PCA9306 translators, U3 and U4, hold the Nucleo's
+pins at 3.3 V. JP1 to JP4 cut a bus line from the Nucleo. The e-stop line is only
+divided, by R1 and R2: LOW or open means stop.
 
-## 🪛 MCU Pin Mapping
+## Placement
 
-| MCU Pin | Function | Net | Notes |
-| ------- | -------- | --- | ----- |
-| ...     | ...      | ... | ...   |
-
-### DUMP
-
-- Supported MCU Dev Boards:
-  - Arduino Nano Original (ATMega328P)
-  - Arduino Nano Every (ATMega4809)
-  - STM32 Nucleo-32 series (e.g. L432KC, F303K8)
-  - Other Nano-format boards also supported:
-    - Any MCU board using the standard Arduino Nano pinout and 0.1" dual-row 15x2 header format
-    - Nano ESP32 and ESP32-S2 variants with Nano footprint (e.g. Nano ESP32 by Arduino, or 3rd party clones)
-    - RP2040 Nano-form boards (e.g. Nano RP2040 Connect, Seeed Studio RP2040 Nano)
-    - CH32V203 or CH32V003 Nano-format RISC-V dev boards
-
-## 🔋 Power Domains
-
-- Logic power: ...
-- High-current domain: ...
-
-## 🧩 Mechanical
-
-- Mounting pattern: ...
-- Dimensions: ...
-- Notes: ...
-
----
-
-<!-- Optional: Add block diagrams or images under docs/assets/ -->
+The bus socket, the mounting holes, the buck, the status LED and the Nucleo are where
+bread-infra's [board formats](https://github.com/feastorg/bread-infra/blob/main/spec/slice/formats.md)
+put them: do not move them. The Nucleo's USB socket faces the bottom edge. JLC's parts
+are on both sides, so an order is two-sided.
