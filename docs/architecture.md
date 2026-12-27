@@ -30,7 +30,7 @@ has +12V and +5VD the same way. All signals run on the outer layers.
 
 ## Bus
 
-The bus may run at 5 V or 3.3 V. Two PCA9306 translators, U3 and U4, hold the Nucleo's
+The bus runs at 5 V. Two PCA9306 translators, U3 and U4, hold the Nucleo's
 pins at 3.3 V. JP1 to JP4 cut a bus line from the Nucleo. The e-stop line is only
 divided, by R1 and R2: LOW or open means stop.
 
